@@ -154,7 +154,7 @@ main {
   gap: 1em;
 }
 
-.piccolo {
+.posizione {
   display: flex;
   flex-direction: column;
   gap: 1em;
