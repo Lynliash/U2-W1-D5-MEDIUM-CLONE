@@ -1,0 +1,321 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Outfit:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Prata&family=Spectral:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;1,200;1,300;1,400;1,500;1,600;1,700;1,800&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Outfit:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Prata&family=Roboto:ital,wght@0,100..900;1,100..900&family=Spectral:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;1,200;1,300;1,400;1,500;1,600;1,700;1,800&display=swap");
+body {
+  background-color: gray;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* HEADER */
+
+svg {
+  width: 100%;
+  height: 100%;
+  transform: translate3d(0px, 0px, 0px);
+}
+
+nav img {
+  width: 150px;
+}
+
+nav li {
+  list-style-type: none;
+  font-family: "Roboto", sans-serif;
+}
+
+nav a {
+  text-decoration: none;
+  color: white;
+}
+
+ul {
+  display: flex;
+  align-items: center;
+  gap: 1.5em;
+  color: #191919;
+}
+
+nav {
+  width: 100%;
+  height: 70px;
+  background-color: #ffc017;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  padding: 0 5em;
+  border-bottom: 1px solid #191919;
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  transition: background-color 0.5s linear;
+}
+
+.nav-scroll {
+  background-color: white;
+}
+
+.btn-scroll {
+  background-color: green;
+}
+
+nav button {
+  padding: 0.6em 1.5em;
+  border-radius: 50px;
+  background-color: #191919;
+  color: white;
+  font-weight: 400;
+  font-family: "Roboto", sans-serif;
+  border: 1px solid #191919;
+  transition: background-color 0.5s linear;
+}
+
+.discover {
+  background-color: #ffc017;
+  height: 350px;
+  display: flex;
+  border-bottom: 1px solid #191919;
+  justify-content: space-between;
+  overflow: hidden;
+}
+
+.discover a {
+  text-decoration: none;
+  color: white;
+}
+
+.title {
+  font-family: "Spectral";
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 1.5em;
+  margin-left: 8em;
+}
+
+.title p {
+  font-family: "Roboto", sans-serif;
+}
+
+.discover button {
+  padding: 0.5em 2.5em;
+  border-radius: 50px;
+  background-color: #191919;
+  color: white;
+  font-weight: 400;
+  font-family: "Roboto", sans-serif;
+  border: 1px solid #191919;
+  margin-top: 1.5em;
+}
+
+h1 {
+  font-size: 5em;
+  letter-spacing: -5px;
+}
+
+.pattern {
+  position: relative;
+  right: -8px;
+}
+
+/*  MAIN */
+
+main {
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  gap: 2em;
+  padding: 3em 5em;
+}
+
+.trend {
+  display: flex;
+  align-items: center;
+  font-family: "Roboto", sans-serif;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.multi-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.5em 1em;
+  position: relative;
+  top: -35px;
+  border-bottom: 1px solid #e6e7e7;
+  padding-bottom: 2em;
+}
+
+.card {
+  padding: 1em 0;
+  display: flex;
+  gap: 1em;
+}
+
+.piccolo {
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+}
+
+.card-number {
+  font-family: "Roboto", sans-serif;
+  font-weight: bold;
+  font-size: 2em;
+  color: #e6e7e7;
+}
+
+.card img {
+  width: 30px;
+  height: 30px;
+  border-radius: 5px;
+}
+
+.card p {
+  font-family: "Roboto", sans-serif;
+  font-weight: 500;
+  font-size: 1em;
+  display: flex;
+  gap: 1em;
+  align-items: center;
+}
+
+.card h6 {
+  font-family: "Roboto", sans-serif;
+  font-weight: bold;
+}
+
+.data {
+  color: #666666;
+  font-family: "Roboto", sans-serif;
+}
+
+.star {
+  display: flex;
+  align-items: center;
+  gap: 0.4em;
+}
+
+.star img {
+  width: 20px;
+  height: 20px;
+}
+
+/* MAIN PARTE DUE */
+
+.articoli {
+  display: flex;
+  align-items: flex-start;
+  gap: 4em;
+}
+
+.posts {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.post p img {
+  width: 30px;
+  height: 30px;
+  border-radius: 100%;
+}
+
+.post {
+  display: flex;
+  align-items: flex-end;
+  gap: 2em;
+  margin-bottom: 3em;
+}
+
+.card-text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7em;
+  width: 445px;
+}
+
+.name {
+  font-family: "Roboto", sans-serif;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 0.8em;
+}
+
+.description {
+  font-family: "Roboto", sans-serif;
+  color: #666666;
+}
+
+.post h6 {
+  font-family: "Roboto", sans-serif;
+  font-weight: 900;
+  font-size: 1.4em;
+}
+
+.topic {
+  background-color: #f2f3f3;
+  border: 1px solid #f2f3f3;
+  padding: 0.35em 0.6em;
+  border-radius: 20px;
+  font-family: "Roboto", sans-serif;
+  color: #666666;
+}
+
+#bookmark {
+  margin-left: auto;
+}
+
+.big-img {
+  display: flex;
+}
+
+.big-img img {
+  width: 220px;
+}
+
+/* PARTE LATERALE */
+
+.subjects {
+  flex-shrink: 0;
+  max-width: 530px;
+}
+
+.subj {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1em;
+  max-width: 520px;
+  padding-bottom: 3em;
+  border-bottom: 1px solid #666666;
+}
+
+.subj h5 {
+  font-family: "Roboto", sans-serif;
+  font-weight: bold;
+  padding-right: 1em;
+  padding-bottom: 1em;
+}
+
+.other {
+  border: 1px solid #666666;
+  border-radius: 5px;
+  color: #666666;
+  padding: 1em 2em;
+  font-family: "Roboto", sans-serif;
+  white-space: nowrap;
+}
+
+.link-generici {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 2em;
+  padding-top: 3em;
+  font-family: "Roboto", sans-serif;
+  color: #666666;
+  text-transform: capitalize;
+}
